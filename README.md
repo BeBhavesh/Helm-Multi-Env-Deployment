@@ -25,6 +25,8 @@ The result is a scalable deployment strategy commonly adopted in enterprise Kube
 
 ## 🏗️ Architecture
 
+```text
+
 
                         Developer
                              │
