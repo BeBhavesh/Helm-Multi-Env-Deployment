@@ -1,4 +1,4 @@
-# 🚀 Multi-Environment Kubernetes Deployments with Helm
+# 🚀Multi-Environment Kubernetes Deployments with Helm
 
 A production-oriented Helm implementation demonstrating how a single chart can be used to deploy applications across multiple environments (Development, Staging, and Production) while maintaining configuration isolation and reducing manifest duplication.
 
